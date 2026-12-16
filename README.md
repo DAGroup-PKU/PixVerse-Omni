@@ -10,7 +10,7 @@
 
 ## News
 
-- ![Release](https://img.shields.io/badge/RELEASE-8A63D2) **2026-12-15** · The PixVerse model was released.
+- ![Release](https://img.shields.io/badge/RELEASE-8A63D2) **2026-12-15** · The PixVerse V7 model was released.
 
 ## Citation
 
