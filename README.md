@@ -14,7 +14,9 @@
 
 ## Citation
 
+```text
 Citation details coming soon.
+```
 
 ## License
 
